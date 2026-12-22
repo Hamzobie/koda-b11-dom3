@@ -1,0 +1,27 @@
+h1{
+    font-family: monospace;
+}
+.deck{
+    width: fit-content;
+    display: grid;
+    grid-template-columns: repeat(9, auto);
+    grid-template-rows: repeat(8, auto);
+    padding: 30px;
+    background-color: bisque;
+    border-radius: 20px;
+}
+.white{
+    width: 50px;
+    background-color: white;
+    border: 1px solid black;
+}
+.black{
+    height: 50px;
+    background-color: black;
+    border: 1px solid black;
+}
+.text{
+    font-weight: 600;
+    padding-right: 20px;
+}
+
